@@ -1,5 +1,7 @@
 {
   "dependencies": {
-    "discord.js": "latest"
+    "discord.js": "latest",
+    "@discordjs/voice": "latest",
+    "@discordjs/opus": "latest"
   }
 }
